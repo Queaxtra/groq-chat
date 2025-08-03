@@ -1,0 +1,151 @@
+{
+  "navbar": {
+    "buttons": {
+      "history": "履歴",
+      "settings": "設定"
+    }
+  },
+  "settings": {
+    "title": "設定",
+    "description": "すべての設定を一箇所で管理できます。",
+    "button": "ホーム",
+    "cards": {
+      "key": {
+        "title": "キー",
+        "description": "Groqから受け取ったキーをここに入力してください。",
+        "inputPlaceholder": "キーを入力してください",
+        "buttons": {
+          "save": "保存",
+          "clear": "クリア"
+        }
+      },
+      "language": {
+        "title": "言語",
+        "description": "ここでアプリケーションの言語を変更できます。",
+        "selectPlaceholder": "言語を選択",
+        "buttons": {
+          "save": "保存",
+          "clear": "クリア"
+        }
+      }
+    },
+    "errors": {
+      "key": {
+        "empty": "キーを入力してください",
+        "success": "キーが正常に保存されました",
+        "delete": "キーが正常に削除されました"
+      },
+      "language": {
+        "success": "言語が正常に保存されました",
+        "delete": "言語が正常に削除されました"
+      }
+    }
+  },
+  "histories": {
+    "title": "履歴",
+    "description": "すべてのチャット履歴を一箇所で管理できます。",
+    "buttons": {
+      "clearAll": "すべてクリア",
+      "view": "表示",
+      "share": "共有",
+      "copied": "コピー済み",
+      "delete": "削除",
+      "home": "ホーム"
+    },
+    "noHistory": {
+      "title": "チャット履歴なし",
+      "description": "新しいチャットを開始して履歴を保存しましょう。"
+    }
+  },
+  "randomMessages": [
+    {
+      "title": "ようこそ！",
+      "content": "どのようにお手伝いできますか？"
+    },
+    {
+      "title": "ご機嫌いかがですか？",
+      "content": "私に何を聞きたいですか？"
+    },
+    {
+      "title": "質問がありますか？",
+      "content": "どんなトピックでもご相談ください。"
+    },
+    {
+      "title": "今日はどのようにお手伝いできますか？",
+      "content": "何か気になることがあれば、遠慮なく聞いてください！"
+    },
+    {
+      "title": "お手伝いします。",
+      "content": "質問したいトピックはありますか？"
+    },
+    {
+      "title": "新しい質問がありますか？",
+      "content": "いつでもお手伝いします。"
+    },
+    {
+      "title": "こんにちは！",
+      "content": "どのようにお手伝いできるか教えてください。"
+    },
+    {
+      "title": "一緒に解決しましょう！",
+      "content": "質問があれば送ってください。"
+    },
+    {
+      "title": "いつでもここにいます。",
+      "content": "必要な情報があればご相談ください。"
+    },
+    {
+      "title": "遠慮なく質問してください。",
+      "content": "どんな質問でもお答えします。"
+    },
+    {
+      "title": "今日はどんな一日ですか？",
+      "content": "お手伝いできることはありますか？"
+    },
+    {
+      "title": "情報が必要ですか？",
+      "content": "何でもお手伝いできます。"
+    },
+    {
+      "title": "他にお手伝いできることはありますか？",
+      "content": "ご質問をお待ちしています。"
+    },
+    {
+      "title": "お帰りなさい！",
+      "content": "どのようにお手伝いできますか？"
+    },
+    {
+      "title": "アイデアがありますか？",
+      "content": "共有したい場合はお知らせください。"
+    }
+  ],
+  "questions": [
+    {
+      "question": "フランスの首都はどこですか？"
+    },
+    {
+      "question": "太陽系で最も大きい惑星はどれですか？"
+    },
+    {
+      "question": "金の化学記号は何ですか？"
+    },
+    {
+      "question": "世界で最も小さい国はどこですか？"
+    }
+  ],
+  "chat": {
+    "thinkingProcess": "思考プロセス",
+    "textareaPlaceholder": "ここにメッセージを入力してください...",
+    "errors": {
+      "copyFailed": "コピーに失敗しました。"
+    }
+  },
+  "models": {
+    "selectModel": "モデルを選択",
+    "searchModel": "モデルを検索..."
+  },
+  "footer": {
+    "copyright": "このサイトはGroq Inc.とは提携していません。すべての商標はそれぞれの所有者に帰属します。",
+    "opensource": "このプロジェクトはGithubでオープンソースです。"
+  }
+}

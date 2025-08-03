@@ -1,0 +1,151 @@
+{
+  "navbar": {
+    "buttons": {
+      "history": "Historial",
+      "settings": "Configuración"
+    }
+  },
+  "settings": {
+    "title": "Configuración",
+    "description": "Puedes gestionar todos tus ajustes desde un solo lugar.",
+    "button": "Inicio",
+    "cards": {
+      "key": {
+        "title": "Clave",
+        "description": "Introduce aquí la clave que recibiste de Groq.",
+        "inputPlaceholder": "Introduce tu clave",
+        "buttons": {
+          "save": "Guardar",
+          "clear": "Borrar"
+        }
+      },
+      "language": {
+        "title": "Idioma",
+        "description": "Puedes cambiar el idioma de la aplicación aquí.",
+        "selectPlaceholder": "Selecciona el idioma",
+        "buttons": {
+          "save": "Guardar",
+          "clear": "Borrar"
+        }
+      }
+    },
+    "errors": {
+      "key": {
+        "empty": "La clave no puede estar vacía",
+        "success": "Clave guardada correctamente",
+        "delete": "Clave eliminada correctamente"
+      },
+      "language": {
+        "success": "Idioma guardado correctamente",
+        "delete": "Idioma eliminado correctamente"
+      }
+    }
+  },
+  "histories": {
+    "title": "Historial",
+    "description": "Puedes gestionar todo tu historial de chat desde un solo lugar.",
+    "buttons": {
+      "clearAll": "Borrar todo",
+      "view": "Ver",
+      "share": "Compartir",
+      "copied": "Copiado",
+      "delete": "Eliminar",
+      "home": "Inicio"
+    },
+    "noHistory": {
+      "title": "Sin historial de chat",
+      "description": "Inicia un nuevo chat para guardar tu historial."
+    }
+  },
+  "randomMessages": [
+    {
+      "title": "¡Bienvenido!",
+      "content": "¿Cómo puedo ayudarte?"
+    },
+    {
+      "title": "¿Cómo estás?",
+      "content": "¿Qué te gustaría preguntarme?"
+    },
+    {
+      "title": "¿Tienes una pregunta?",
+      "content": "Puedes consultarme sobre cualquier tema."
+    },
+    {
+      "title": "¿Cómo puedo ayudarte hoy?",
+      "content": "Si tienes curiosidad por algo, ¡solo pregunta!"
+    },
+    {
+      "title": "Estoy aquí para ayudar.",
+      "content": "¿Hay algún tema sobre el que te gustaría preguntar?"
+    },
+    {
+      "title": "¿Tienes una nueva pregunta?",
+      "content": "Siempre estoy feliz de ayudar."
+    },
+    {
+      "title": "¡Hola!",
+      "content": "Dime cómo puedo asistirte."
+    },
+    {
+      "title": "¡Resolvámoslo juntos!",
+      "content": "Puedes enviarme tus preguntas."
+    },
+    {
+      "title": "Siempre estoy aquí.",
+      "content": "Puedes consultarme para acceder a la información que necesitas."
+    },
+    {
+      "title": "No dudes en preguntar.",
+      "content": "Estoy aquí para cualquier pregunta que tengas en mente."
+    },
+    {
+      "title": "¿Cómo va tu día?",
+      "content": "¿Hay algo en lo que pueda ayudarte?"
+    },
+    {
+      "title": "¿Te gustaría obtener información?",
+      "content": "Puedo ayudarte con cualquier cosa."
+    },
+    {
+      "title": "¿Hay algo más en lo que pueda ayudar?",
+      "content": "Estoy esperando tus preguntas."
+    },
+    {
+      "title": "¡Bienvenido de nuevo!",
+      "content": "¿Cómo puedo ayudarte?"
+    },
+    {
+      "title": "¿Tienes una idea?",
+      "content": "Estoy aquí si quieres compartirla."
+    }
+  ],
+  "questions": [
+    {
+      "question": "¿Cuál es la capital de Francia?"
+    },
+    {
+      "question": "¿Cuál es el planeta más grande de nuestro sistema solar?"
+    },
+    {
+      "question": "¿Cuál es el símbolo químico del oro?"
+    },
+    {
+      "question": "¿Cuál es el país más pequeño del mundo?"
+    }
+  ],
+  "chat": {
+    "thinkingProcess": "Proceso de pensamiento",
+    "textareaPlaceholder": "Escribe tu mensaje aquí...",
+    "errors": {
+      "copyFailed": "Error al copiar."
+    }
+  },
+  "models": {
+    "selectModel": "Seleccionar modelo",
+    "searchModel": "Buscar modelo..."
+  },
+  "footer": {
+    "copyright": "Este sitio no está afiliado con Groq Inc. Todas las marcas registradas pertenecen a sus respectivos propietarios.",
+    "opensource": "Este proyecto es de código abierto en Github."
+  }
+}

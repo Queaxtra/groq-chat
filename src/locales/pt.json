@@ -1,0 +1,151 @@
+{
+  "navbar": {
+    "buttons": {
+      "history": "Histórico",
+      "settings": "Configurações"
+    }
+  },
+  "settings": {
+    "title": "Configurações",
+    "description": "Você pode gerenciar todas as suas configurações em um só lugar.",
+    "button": "Início",
+    "cards": {
+      "key": {
+        "title": "Chave",
+        "description": "Insira aqui a chave que você recebeu da Groq.",
+        "inputPlaceholder": "Digite sua chave",
+        "buttons": {
+          "save": "Salvar",
+          "clear": "Limpar"
+        }
+      },
+      "language": {
+        "title": "Idioma",
+        "description": "Você pode alterar o idioma do aplicativo aqui.",
+        "selectPlaceholder": "Selecione o idioma",
+        "buttons": {
+          "save": "Salvar",
+          "clear": "Limpar"
+        }
+      }
+    },
+    "errors": {
+      "key": {
+        "empty": "A chave não pode estar vazia",
+        "success": "Chave salva com sucesso",
+        "delete": "Chave excluída com sucesso"
+      },
+      "language": {
+        "success": "Idioma salvo com sucesso",
+        "delete": "Idioma excluído com sucesso"
+      }
+    }
+  },
+  "histories": {
+    "title": "Histórico",
+    "description": "Você pode gerenciar todo o seu histórico de conversas em um só lugar.",
+    "buttons": {
+      "clearAll": "Limpar tudo",
+      "view": "Visualizar",
+      "share": "Compartilhar",
+      "copied": "Copiado",
+      "delete": "Excluir",
+      "home": "Início"
+    },
+    "noHistory": {
+      "title": "Sem histórico de conversa",
+      "description": "Inicie uma nova conversa para salvar seu histórico."
+    }
+  },
+  "randomMessages": [
+    {
+      "title": "Bem-vindo!",
+      "content": "Como posso ajudar você?"
+    },
+    {
+      "title": "Como vai você?",
+      "content": "O que você gostaria de me perguntar?"
+    },
+    {
+      "title": "Você tem uma pergunta?",
+      "content": "Você pode me consultar sobre qualquer assunto."
+    },
+    {
+      "title": "Como posso ajudar você hoje?",
+      "content": "Se estiver curioso sobre algo, é só perguntar!"
+    },
+    {
+      "title": "Estou aqui para ajudar.",
+      "content": "Há algum assunto sobre o qual você gostaria de perguntar?"
+    },
+    {
+      "title": "Você tem uma nova pergunta?",
+      "content": "Estou sempre feliz em ajudar."
+    },
+    {
+      "title": "Olá!",
+      "content": "Diga-me como posso ajudar você."
+    },
+    {
+      "title": "Vamos resolver juntos!",
+      "content": "Você pode me enviar suas perguntas."
+    },
+    {
+      "title": "Estou sempre aqui.",
+      "content": "Você pode me consultar para acessar as informações que precisa."
+    },
+    {
+      "title": "Não hesite em perguntar.",
+      "content": "Estou aqui para qualquer dúvida que você tiver."
+    },
+    {
+      "title": "Como está o seu dia?",
+      "content": "Há algo com que eu possa ajudar?"
+    },
+    {
+      "title": "Gostaria de obter informações?",
+      "content": "Posso ajudar você com qualquer coisa."
+    },
+    {
+      "title": "Há mais alguma coisa com que eu possa ajudar?",
+      "content": "Estou aguardando suas perguntas."
+    },
+    {
+      "title": "Bem-vindo de volta!",
+      "content": "Como posso ajudar você?"
+    },
+    {
+      "title": "Você tem uma ideia?",
+      "content": "Estou aqui se quiser compartilhar."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Qual é a capital da França?"
+    },
+    {
+      "question": "Qual é o maior planeta do nosso sistema solar?"
+    },
+    {
+      "question": "Qual é o símbolo químico do ouro?"
+    },
+    {
+      "question": "Qual é o menor país do mundo?"
+    }
+  ],
+  "chat": {
+    "thinkingProcess": "Processo de pensamento",
+    "textareaPlaceholder": "Digite sua mensagem aqui...",
+    "errors": {
+      "copyFailed": "Falha ao copiar."
+    }
+  },
+  "models": {
+    "selectModel": "Selecionar modelo",
+    "searchModel": "Pesquisar modelo..."
+  },
+  "footer": {
+    "copyright": "Este site não é afiliado à Groq Inc. Todas as marcas registradas pertencem aos seus respectivos proprietários.",
+    "opensource": "Este projeto é open source no Github."
+  }
+}

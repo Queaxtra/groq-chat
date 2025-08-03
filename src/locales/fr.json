@@ -1,0 +1,151 @@
+{
+  "navbar": {
+    "buttons": {
+      "history": "Historique",
+      "settings": "Paramètres"
+    }
+  },
+  "settings": {
+    "title": "Paramètres",
+    "description": "Vous pouvez gérer tous vos paramètres à partir d'un seul endroit.",
+    "button": "Accueil",
+    "cards": {
+      "key": {
+        "title": "Clé",
+        "description": "Entrez ici la clé que vous avez reçue de Groq.",
+        "inputPlaceholder": "Entrez votre clé",
+        "buttons": {
+          "save": "Enregistrer",
+          "clear": "Effacer"
+        }
+      },
+      "language": {
+        "title": "Langue",
+        "description": "Vous pouvez changer la langue de l'application ici.",
+        "selectPlaceholder": "Sélectionnez la langue",
+        "buttons": {
+          "save": "Enregistrer",
+          "clear": "Effacer"
+        }
+      }
+    },
+    "errors": {
+      "key": {
+        "empty": "La clé ne peut pas être vide",
+        "success": "Clé enregistrée avec succès",
+        "delete": "Clé supprimée avec succès"
+      },
+      "language": {
+        "success": "Langue enregistrée avec succès",
+        "delete": "Langue supprimée avec succès"
+      }
+    }
+  },
+  "histories": {
+    "title": "Historique",
+    "description": "Vous pouvez gérer tout votre historique de chat à partir d'un seul endroit.",
+    "buttons": {
+      "clearAll": "Tout effacer",
+      "view": "Voir",
+      "share": "Partager",
+      "copied": "Copié",
+      "delete": "Supprimer",
+      "home": "Accueil"
+    },
+    "noHistory": {
+      "title": "Aucun historique de chat",
+      "description": "Commencez une nouvelle discussion pour enregistrer votre historique."
+    }
+  },
+  "randomMessages": [
+    {
+      "title": "Bienvenue !",
+      "content": "Comment puis-je vous aider ?"
+    },
+    {
+      "title": "Comment ça va ?",
+      "content": "Que souhaitez-vous me demander ?"
+    },
+    {
+      "title": "Avez-vous une question ?",
+      "content": "Vous pouvez me consulter sur n'importe quel sujet."
+    },
+    {
+      "title": "Comment puis-je vous aider aujourd'hui ?",
+      "content": "Si vous êtes curieux de quelque chose, demandez simplement !"
+    },
+    {
+      "title": "Je suis là pour vous aider.",
+      "content": "Y a-t-il un sujet sur lequel vous souhaitez poser une question ?"
+    },
+    {
+      "title": "Avez-vous une nouvelle question ?",
+      "content": "Je suis toujours heureux d'aider."
+    },
+    {
+      "title": "Bonjour !",
+      "content": "Dites-moi comment je peux vous aider."
+    },
+    {
+      "title": "Résolvons-le ensemble !",
+      "content": "Vous pouvez m'envoyer vos questions."
+    },
+    {
+      "title": "Je suis toujours là.",
+      "content": "Vous pouvez me consulter pour accéder à l'information dont vous avez besoin."
+    },
+    {
+      "title": "N'hésitez pas à demander.",
+      "content": "Je suis là pour toutes les questions que vous avez en tête."
+    },
+    {
+      "title": "Comment se passe votre journée ?",
+      "content": "Y a-t-il quelque chose avec lequel je peux vous aider ?"
+    },
+    {
+      "title": "Souhaitez-vous obtenir des informations ?",
+      "content": "Je peux vous aider avec tout."
+    },
+    {
+      "title": "Y a-t-il autre chose avec lequel je peux aider ?",
+      "content": "J'attends vos questions."
+    },
+    {
+      "title": "Bon retour !",
+      "content": "Comment puis-je vous aider ?"
+    },
+    {
+      "title": "Avez-vous une idée ?",
+      "content": "Je suis là si vous souhaitez partager."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Quelle est la capitale de la France ?"
+    },
+    {
+      "question": "Quelle est la plus grande planète de notre système solaire ?"
+    },
+    {
+      "question": "Quel est le symbole chimique de l'or ?"
+    },
+    {
+      "question": "Quel est le plus petit pays du monde ?"
+    }
+  ],
+  "chat": {
+    "thinkingProcess": "Processus de réflexion",
+    "textareaPlaceholder": "Tapez votre message ici...",
+    "errors": {
+      "copyFailed": "Échec de la copie."
+    }
+  },
+  "models": {
+    "selectModel": "Sélectionner un modèle",
+    "searchModel": "Rechercher un modèle..."
+  },
+  "footer": {
+    "copyright": "Ce site n'est pas affilié à Groq Inc. Toutes les marques appartiennent à leurs propriétaires respectifs.",
+    "opensource": "Ce projet est open source sur Github."
+  }
+}

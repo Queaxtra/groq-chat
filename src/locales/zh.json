@@ -1,0 +1,151 @@
+{
+  "navbar": {
+    "buttons": {
+      "history": "历史",
+      "settings": "设置"
+    }
+  },
+  "settings": {
+    "title": "设置",
+    "description": "您可以在一个地方管理所有设置。",
+    "button": "主页",
+    "cards": {
+      "key": {
+        "title": "密钥",
+        "description": "在此输入您从 Groq 获得的密钥。",
+        "inputPlaceholder": "请输入您的密钥",
+        "buttons": {
+          "save": "保存",
+          "clear": "清除"
+        }
+      },
+      "language": {
+        "title": "语言",
+        "description": "您可以在这里更改应用程序的语言。",
+        "selectPlaceholder": "选择语言",
+        "buttons": {
+          "save": "保存",
+          "clear": "清除"
+        }
+      }
+    },
+    "errors": {
+      "key": {
+        "empty": "密钥不能为空",
+        "success": "密钥保存成功",
+        "delete": "密钥删除成功"
+      },
+      "language": {
+        "success": "语言保存成功",
+        "delete": "语言删除成功"
+      }
+    }
+  },
+  "histories": {
+    "title": "历史",
+    "description": "您可以在一个地方管理所有聊天记录。",
+    "buttons": {
+      "clearAll": "全部清除",
+      "view": "查看",
+      "share": "分享",
+      "copied": "已复制",
+      "delete": "删除",
+      "home": "主页"
+    },
+    "noHistory": {
+      "title": "没有聊天记录",
+      "description": "开始新的聊天以保存您的历史记录。"
+    }
+  },
+  "randomMessages": [
+    {
+      "title": "欢迎！",
+      "content": "我能帮您什么？"
+    },
+    {
+      "title": "你好吗？",
+      "content": "您想问我什么？"
+    },
+    {
+      "title": "你有问题吗？",
+      "content": "您可以向我咨询任何主题。"
+    },
+    {
+      "title": "今天我能帮您什么？",
+      "content": "如果您对某事好奇，尽管问我！"
+    },
+    {
+      "title": "我在这里帮助您。",
+      "content": "有想要咨询的话题吗？"
+    },
+    {
+      "title": "你有新问题吗？",
+      "content": "我很乐意帮助您。"
+    },
+    {
+      "title": "你好！",
+      "content": "告诉我如何协助您。"
+    },
+    {
+      "title": "让我们一起解决吧！",
+      "content": "您可以把问题发给我。"
+    },
+    {
+      "title": "我一直都在。",
+      "content": "您可以咨询我以获取所需信息。"
+    },
+    {
+      "title": "请随时提问。",
+      "content": "我随时为您解答任何问题。"
+    },
+    {
+      "title": "你今天过得怎么样？",
+      "content": "有什么我可以帮忙的吗？"
+    },
+    {
+      "title": "您想获取信息吗？",
+      "content": "我可以帮您任何事情。"
+    },
+    {
+      "title": "还有其他我可以帮忙的吗？",
+      "content": "我在等您的问题。"
+    },
+    {
+      "title": "欢迎回来！",
+      "content": "我能帮您什么？"
+    },
+    {
+      "title": "你有想法吗？",
+      "content": "如果您想分享，我在这里。"
+    }
+  ],
+  "questions": [
+    {
+      "question": "法国的首都是哪里？"
+    },
+    {
+      "question": "太阳系中最大的行星是哪一颗？"
+    },
+    {
+      "question": "黄金的化学符号是什么？"
+    },
+    {
+      "question": "世界上最小的国家是哪个？"
+    }
+  ],
+  "chat": {
+    "thinkingProcess": "思考过程",
+    "textareaPlaceholder": "在这里输入您的消息...",
+    "errors": {
+      "copyFailed": "复制失败。"
+    }
+  },
+  "models": {
+    "selectModel": "选择模型",
+    "searchModel": "搜索模型..."
+  },
+  "footer": {
+    "copyright": "本网站与 Groq Inc. 无关联。所有商标均属于其各自所有者。",
+    "opensource": "该项目在 Github 上开源。"
+  }
+}

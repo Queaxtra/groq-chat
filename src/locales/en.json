@@ -1,0 +1,151 @@
+{
+  "navbar": {
+    "buttons": {
+      "history": "History",
+      "settings": "Settings"
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "description": "You can manage all your settings from one place.",
+    "button": "Home",
+    "cards": {
+      "key": {
+        "title": "Key",
+        "description": "Enter the key you received from Groq here.",
+        "inputPlaceholder": "Enter your key",
+        "buttons": {
+          "save": "Save",
+          "clear": "Clear"
+        }
+      },
+      "language": {
+        "title": "Language",
+        "description": "You can change the application's language here.",
+        "selectPlaceholder": "Select language",
+        "buttons": {
+          "save": "Save",
+          "clear": "Clear"
+        }
+      }
+    },
+    "errors": {
+      "key": {
+        "empty": "Key cannot be empty",
+        "success": "Key saved successfully",
+        "delete": "Key deleted successfully"
+      },
+      "language": {
+        "success": "Language saved successfully",
+        "delete": "Language deleted successfully"
+      }
+    }
+  },
+  "histories": {
+    "title": "History",
+    "description": "You can manage all your chat history from one place.",
+    "buttons": {
+      "clearAll": "Clear All",
+      "view": "View",
+      "share": "Share",
+      "copied": "Copied",
+      "delete": "Delete",
+      "home": "Home"
+    },
+    "noHistory": {
+      "title": "No Chat History",
+      "description": "Start a new chat to save your history."
+    }
+  },
+  "randomMessages": [
+    {
+      "title": "Welcome!",
+      "content": "How can I help you?"
+    },
+    {
+      "title": "How are you?",
+      "content": "What would you like to ask me?"
+    },
+    {
+      "title": "Do you have a question?",
+      "content": "You can consult me on any topic."
+    },
+    {
+      "title": "How can I help you today?",
+      "content": "If you're curious about something, just ask!"
+    },
+    {
+      "title": "I'm here to help.",
+      "content": "Is there a topic you'd like to ask about?"
+    },
+    {
+      "title": "Do you have a new question?",
+      "content": "I'm always happy to help."
+    },
+    {
+      "title": "Hello!",
+      "content": "Tell me how I can assist you."
+    },
+    {
+      "title": "Let's solve it together!",
+      "content": "You can send me your questions."
+    },
+    {
+      "title": "I'm always here.",
+      "content": "You can consult me to access the information you need."
+    },
+    {
+      "title": "Don't hesitate to ask.",
+      "content": "I'm here for any questions on your mind."
+    },
+    {
+      "title": "How is your day going?",
+      "content": "Is there anything I can help you with?"
+    },
+    {
+      "title": "Would you like to get information?",
+      "content": "I can help you with anything."
+    },
+    {
+      "title": "Is there anything else I can help with?",
+      "content": "I'm waiting for your questions."
+    },
+    {
+      "title": "Welcome back!",
+      "content": "How can I help you?"
+    },
+    {
+      "title": "Do you have an idea?",
+      "content": "I'm here if you'd like to share."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What is the capital of France?"
+    },
+    {
+      "question": "Which is the largest planet in our solar system?"
+    },
+    {
+      "question": "What is the chemical symbol for gold?"
+    },
+    {
+      "question": "Which is the smallest country in the world?"
+    }
+  ],
+  "chat": {
+    "thinkingProcess": "Thinking process",
+    "textareaPlaceholder": "Type your message here...",
+    "errors": {
+      "copyFailed": "Copy failed."
+    }
+  },
+  "models": {
+    "selectModel": "Select model",
+    "searchModel": "Search model..."
+  },
+  "footer": {
+    "copyright": "This site is not affiliated with Groq Inc. All trademarks belong to their respective owners.",
+    "opensource": "This project is open source on Github."
+  }
+}

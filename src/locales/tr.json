@@ -1,0 +1,151 @@
+{
+  "navbar": {
+    "buttons": {
+      "history": "Geçmiş",
+      "settings": "Ayarlar"
+    }
+  },
+  "settings": {
+    "title": "Ayarlar",
+    "description": "Tüm ayarlarınızı tek bir yerden yönetebilirsiniz.",
+    "button": "Anasayfa",
+    "cards": {
+      "key": {
+        "title": "Anahtar",
+        "description": "Groq'dan aldığınız anahtarınızı buraya girin.",
+        "inputPlaceholder": "Anahtarınızı girin",
+        "buttons": {
+          "save": "Kaydet",
+          "clear": "Temizle"
+        }
+      },
+      "language": {
+        "title": "Dil",
+        "description": "Uygulamanın dilini buradan değiştirebilirsiniz.",
+        "selectPlaceholder": "Dil seçin",
+        "buttons": {
+          "save": "Kaydet",
+          "clear": "Temizle"
+        }
+      }
+    },
+    "errors": {
+      "key": {
+        "empty": "Anahtar boş olamaz",
+        "success": "Anahtar başarıyla kaydedildi",
+        "delete": "Anahtar başarıyla silindi"
+      },
+      "language": {
+        "success": "Dil başarıyla kaydedildi",
+        "delete": "Dil başarıyla silindi"
+      }
+    }
+  },
+  "histories": {
+    "title": "Geçmiş",
+    "description": "Tüm sohbet geçmişinizi tek bir yerden yönetebilirsiniz.",
+    "buttons": {
+      "clearAll": "Tümünü Temizle",
+      "view": "Görüntüle",
+      "share": "Paylaş",
+      "copied": "Kopyalandı",
+      "delete": "Sil",
+      "home": "Anasayfa"
+    },
+    "noHistory": {
+      "title": "Sohbet Geçmişi Yok",
+      "description": "Geçmişinizi kaydetmek için yeni bir sohbet başlatın."
+    }
+  },
+  "randomMessages": [
+    {
+      "title": "Hoş geldiniz!",
+      "content": "Size nasıl yardımcı olabilirim?"
+    },
+    {
+      "title": "Nasılsınız?",
+      "content": "Bana ne sormak istersiniz?"
+    },
+    {
+      "title": "Bir sorunuz var mı?",
+      "content": "Her konuda bana danışabilirsiniz."
+    },
+    {
+      "title": "Bugün size nasıl yardımcı olabilirim?",
+      "content": "Bir şey merak ediyorsanız, sadece sorun!"
+    },
+    {
+      "title": "Yardım etmek için buradayım.",
+      "content": "Sormak istediğiniz bir konu var mı?"
+    },
+    {
+      "title": "Yeni bir sorunuz var mı?",
+      "content": "Yardımcı olmaktan her zaman mutluluk duyarım."
+    },
+    {
+      "title": "Merhaba!",
+      "content": "Size nasıl yardımcı olabileceğimi söyleyin."
+    },
+    {
+      "title": "Birlikte çözelim!",
+      "content": "Sorularınızı bana gönderebilirsiniz."
+    },
+    {
+      "title": "Her zaman buradayım.",
+      "content": "İhtiyacınız olan bilgiye ulaşmak için bana danışabilirsiniz."
+    },
+    {
+      "title": "Sormaktan çekinmeyin.",
+      "content": "Aklınızdaki her türlü soru için buradayım."
+    },
+    {
+      "title": "Gününüz nasıl geçiyor?",
+      "content": "Size yardımcı olabileceğim bir şey var mı?"
+    },
+    {
+      "title": "Bilgi almak ister misiniz?",
+      "content": "Her konuda size yardımcı olabilirim."
+    },
+    {
+      "title": "Başka yardımcı olabileceğim bir şey var mı?",
+      "content": "Sorularınızı bekliyorum."
+    },
+    {
+      "title": "Tekrar hoş geldiniz!",
+      "content": "Size nasıl yardımcı olabilirim?"
+    },
+    {
+      "title": "Bir fikriniz var mı?",
+      "content": "Paylaşmak isterseniz buradayım."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Fransa'nın başkenti neresidir?"
+    },
+    {
+      "question": "Güneş sistemimizdeki en büyük gezegen hangisidir?"
+    },
+    {
+      "question": "Altının kimyasal sembolü nedir?"
+    },
+    {
+      "question": "Dünyanın en küçük ülkesi hangisidir?"
+    }
+  ],
+  "chat": {
+    "thinkingProcess": "Düşünme süreci",
+    "textareaPlaceholder": "Mesajınızı buraya yazın...",
+    "errors": {
+      "copyFailed": "Kopyalama başarısız oldu."
+    }
+  },
+  "models": {
+    "selectModel": "Model seçin",
+    "searchModel": "Model ara..."
+  },
+  "footer": {
+    "copyright": "Bu site Groq Inc. ile ilişkili değildir. Tüm ticari markalar ilgili sahiplerine aittir.",
+    "opensource": "Bu proje Github'da açık kaynaklıdır."
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "navbar": {
+    "buttons": {
+      "history": "Verlauf",
+      "settings": "Einstellungen"
+    }
+  },
+  "settings": {
+    "title": "Einstellungen",
+    "description": "Sie können alle Ihre Einstellungen an einem Ort verwalten.",
+    "button": "Startseite",
+    "cards": {
+      "key": {
+        "title": "Schlüssel",
+        "description": "Geben Sie hier den Schlüssel ein, den Sie von Groq erhalten haben.",
+        "inputPlaceholder": "Geben Sie Ihren Schlüssel ein",
+        "buttons": {
+          "save": "Speichern",
+          "clear": "Löschen"
+        }
+      },
+      "language": {
+        "title": "Sprache",
+        "description": "Sie können hier die Sprache der Anwendung ändern.",
+        "selectPlaceholder": "Sprache auswählen",
+        "buttons": {
+          "save": "Speichern",
+          "clear": "Löschen"
+        }
+      }
+    },
+    "errors": {
+      "key": {
+        "empty": "Schlüssel darf nicht leer sein",
+        "success": "Schlüssel erfolgreich gespeichert",
+        "delete": "Schlüssel erfolgreich gelöscht"
+      },
+      "language": {
+        "success": "Sprache erfolgreich gespeichert",
+        "delete": "Sprache erfolgreich gelöscht"
+      }
+    }
+  },
+  "histories": {
+    "title": "Verlauf",
+    "description": "Sie können Ihren gesamten Chatverlauf an einem Ort verwalten.",
+    "buttons": {
+      "clearAll": "Alles löschen",
+      "view": "Ansehen",
+      "share": "Teilen",
+      "copied": "Kopiert",
+      "delete": "Löschen",
+      "home": "Startseite"
+    },
+    "noHistory": {
+      "title": "Kein Chatverlauf",
+      "description": "Starten Sie einen neuen Chat, um Ihren Verlauf zu speichern."
+    }
+  },
+  "randomMessages": [
+    {
+      "title": "Willkommen!",
+      "content": "Wie kann ich Ihnen helfen?"
+    },
+    {
+      "title": "Wie geht es Ihnen?",
+      "content": "Was möchten Sie mich fragen?"
+    },
+    {
+      "title": "Haben Sie eine Frage?",
+      "content": "Sie können mich zu jedem Thema konsultieren."
+    },
+    {
+      "title": "Wie kann ich Ihnen heute helfen?",
+      "content": "Wenn Sie neugierig auf etwas sind, fragen Sie einfach!"
+    },
+    {
+      "title": "Ich bin hier, um zu helfen.",
+      "content": "Gibt es ein Thema, über das Sie sprechen möchten?"
+    },
+    {
+      "title": "Haben Sie eine neue Frage?",
+      "content": "Ich helfe Ihnen immer gerne."
+    },
+    {
+      "title": "Hallo!",
+      "content": "Sagen Sie mir, wie ich Ihnen helfen kann."
+    },
+    {
+      "title": "Lassen Sie uns das gemeinsam lösen!",
+      "content": "Sie können mir Ihre Fragen senden."
+    },
+    {
+      "title": "Ich bin immer hier.",
+      "content": "Sie können mich konsultieren, um die Informationen zu erhalten, die Sie benötigen."
+    },
+    {
+      "title": "Zögern Sie nicht zu fragen.",
+      "content": "Ich bin für alle Ihre Fragen da."
+    },
+    {
+      "title": "Wie läuft Ihr Tag?",
+      "content": "Gibt es etwas, wobei ich Ihnen helfen kann?"
+    },
+    {
+      "title": "Möchten Sie Informationen erhalten?",
+      "content": "Ich kann Ihnen bei allem helfen."
+    },
+    {
+      "title": "Gibt es noch etwas, wobei ich helfen kann?",
+      "content": "Ich warte auf Ihre Fragen."
+    },
+    {
+      "title": "Willkommen zurück!",
+      "content": "Wie kann ich Ihnen helfen?"
+    },
+    {
+      "title": "Haben Sie eine Idee?",
+      "content": "Ich bin hier, wenn Sie sie teilen möchten."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Was ist die Hauptstadt von Frankreich?"
+    },
+    {
+      "question": "Welcher ist der größte Planet in unserem Sonnensystem?"
+    },
+    {
+      "question": "Was ist das chemische Symbol für Gold?"
+    },
+    {
+      "question": "Welches ist das kleinste Land der Welt?"
+    }
+  ],
+  "chat": {
+    "thinkingProcess": "Denkprozess",
+    "textareaPlaceholder": "Geben Sie hier Ihre Nachricht ein...",
+    "errors": {
+      "copyFailed": "Kopieren fehlgeschlagen."
+    }
+  },
+  "models": {
+    "selectModel": "Modell auswählen",
+    "searchModel": "Modell suchen..."
+  },
+  "footer": {
+    "copyright": "Diese Seite steht in keiner Verbindung zu Groq Inc. Alle Marken gehören ihren jeweiligen Eigentümern.",
+    "opensource": "Dieses Projekt ist Open Source auf Github."
+  }
+}
